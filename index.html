@@ -1,0 +1,273 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starbucks Cafe</title>
+    <link rel="stylesheet" href="./main.css">
+</head>
+<body>
+
+    <!-- LOGIN -->
+    <div class="login-page" id="loginPage">
+        <div class="login-box">
+            <div class="logo login-logo">Star<span>Bucks</span></div>
+            <p class="login-small">WELCOME BACK</p>
+            <h1>Saytga kirish</h1>
+            <p class="login-text">Davom etish uchun login va parolingizni kiriting.</p>
+
+            <form id="loginForm">
+                <label for="username">Login</label>
+                <input type="text" id="username" placeholder="Loginingizni kiriting" required>
+
+                <label for="password">Parol</label>
+                <input type="password" id="password" placeholder="Parolingizni kiriting" required>
+
+                <p class="login-error" id="loginError"></p>
+                <button class="green-button login-button" type="submit">Kirish</button>
+            </form>
+
+            <p class="demo-info">Demo login: <b>admin</b> | Parol: <b>12345</b></p>
+        </div>
+    </div>
+
+    <!-- MAIN WEBSITE -->
+    <div class="website" id="website">
+
+        <header class="header" id="home">
+            <a href="#home" class="logo">Star<span>Bucks</span></a>
+
+            <nav class="navbar" id="navbar">
+                <a href="#home">Home</a>
+                <a href="#products">Products</a>
+                <a href="#events">Events</a>
+                <a href="#contacts">Contacts</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="icon-button" id="themeButton">☀</button>
+                <button class="cart-button" id="cartButton">🛒 <span id="cartCount">0</span></button>
+                <button class="logout-button" id="logoutButton">Chiqish</button>
+                <button class="menu-button" id="menuButton">☰</button>
+            </div>
+        </header>
+
+        <main>
+
+            <!-- HERO -->
+            <section class="hero section">
+                <div class="hero-content">
+                    <p class="green-text">FRESH COFFEE EVERY DAY</p>
+
+                    <h1>New Cafe<br>by <span>StarBucks</span></h1>
+
+                    <p class="description">
+                        Har bir kuningizni mazali qahva va yoqimli kayfiyat bilan boshlang.
+                        Siz uchun eng sara ichimliklar tayyorlaymiz.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#products" class="green-button">Buyurtma berish</a>
+                        <a href="#about" class="outline-button">Biz haqimizda</a>
+                    </div>
+
+                    <div class="statistics">
+                        <div>
+                            <h2>9k<span>+</span></h2>
+                            <p>Mamnun mijozlar</p>
+                        </div>
+
+                        <div>
+                            <h2>2k<span>+</span></h2>
+                            <p>Kunlik buyurtma</p>
+                        </div>
+
+                        <div>
+                            <h2>28<span>+</span></h2>
+                            <p>Qahva turlari</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <div class="discount">45%<small>OFF</small></div>
+                    <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=700" alt="Coffee cup">
+                    <div class="image-label">Fresh coffee</div>
+                </div>
+            </section>
+
+            <!-- FEATURES -->
+            <section class="features">
+                <div class="feature">
+                    <div class="feature-icon">☕</div>
+                    <h3>Tasty</h3>
+                    <p>Har kuni yangi va mazali qahva</p>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">🚀</div>
+                    <h3>Fast</h3>
+                    <p>Tez va qulay xizmat ko‘rsatish</p>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">📍</div>
+                    <h3>Available</h3>
+                    <p>Sizga yaqin manzilda</p>
+                </div>
+            </section>
+
+            <!-- ABOUT -->
+            <section class="about section" id="about">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=900" alt="Cafe interior">
+                    <span class="round-label">WE<br>HAVE<br>COFFEE</span>
+                </div>
+
+                <div class="about-content">
+                    <p class="green-text">ABOUT OUR CAFE</p>
+                    <h2>We make<br><span>delicious</span></h2>
+
+                    <p>
+                        Biz sifatli qahva donalaridan foydalanamiz.
+                        Har bir ichimlik mehr va e'tibor bilan tayyorlanadi.
+                        Do‘stlaringiz bilan vaqt o‘tkazish uchun bizning kafemizga tashrif buyuring.
+                    </p>
+
+                    <a href="#contacts" class="green-button">Biz bilan bog‘lanish</a>
+                </div>
+            </section>
+
+            <!-- PRODUCTS -->
+            <section class="products-section section" id="products">
+                <div class="section-heading">
+                    <div>
+                        <p class="green-text">OUR MENU</p>
+                        <h2>Our New<br><span>Products</span></h2>
+                    </div>
+
+                    <p>O‘zingiz yoqtirgan qahvani tanlang va buyurtma bering.</p>
+                </div>
+
+                <div class="products" id="productsContainer"></div>
+            </section>
+
+            <!-- EVENTS -->
+            <section class="events-section section" id="events">
+                <div class="section-heading event-heading">
+                    <p>Discover our<br><span>New Events</span></p>
+                    <h2>Our New<br><span>Events</span></h2>
+                </div>
+
+                <div class="events">
+
+                    <div class="event-card event-one clickable-event"
+                         data-event="Coffee Day" tabindex="0" role="button">
+                        <div>
+                            <p>TWO COFFEE</p>
+                            <h3>TWO COFFEE FOR 1 PRICE</h3>
+                            <button class="green-button event-button">More</button>
+                        </div>
+                    </div>
+
+                    <div class="event-card event-two clickable-event"
+                         data-event="Kitchen Tour" tabindex="0" role="button">
+                        <div>
+                            <p>KITCHEN TOUR</p>
+                            <h3>Enjoy your favorite coffee</h3>
+                            <button class="green-button event-button">More</button>
+                        </div>
+                    </div>
+
+                    <div class="event-card event-three clickable-event"
+                         data-event="Free Coffee" tabindex="0" role="button">
+                        <div>
+                            <p>FREE COFFEE</p>
+                            <h3>FREE COFFEE FOR 3 COFFEE</h3>
+                            <button class="green-button event-button">More</button>
+                        </div>
+                    </div>
+
+                    <div class="event-card event-four clickable-event"
+                         data-event="Our Instagram" tabindex="0" role="button">
+                        <div>
+                            <p>OUR INSTAGRAM</p>
+                            <h3>Follow our Instagram</h3>
+                            <button class="green-button event-button">More</button>
+                        </div>
+                    </div>
+
+                    <div class="event-card event-five clickable-event"
+                         data-event="Our Cafe" tabindex="0" role="button">
+                        <div>
+                            <p>WHERE ARE YOU?</p>
+                            <h3>CHOOSE US!</h3>
+                            <button class="green-button event-button">More</button>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- CONTACTS -->
+            <section class="contacts-section section" id="contacts">
+                <div class="contacts-content">
+                    <p class="green-text">CONTACT US</p>
+                    <h2>Our<br><span>Contacts</span></h2>
+
+                    <p>Savollaringiz yoki takliflaringiz bormi? Biz bilan bog‘laning.</p>
+
+                    <a href="https://instagram.com/" target="_blank">◎ @starbuckscoffee</a>
+                    <a href="tel:+998901234567">☎ +998 90 123 45 67</a>
+                    <a href="mailto:hello@starbuckscafe.uz">✉ hello@starbuckscafe.uz</a>
+                </div>
+
+                <div class="contacts-image">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800" alt="Cafe building">
+                    <span class="round-label">WE<br>ARE<br>HERE</span>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <a href="#home" class="logo">Star<span>Bucks</span></a>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#products">Products</a>
+                <a href="#events">Events</a>
+                <a href="#contacts">Contacts</a>
+            </div>
+
+            <p>© 2026 Starbucks Cafe. All rights reserved.</p>
+        </footer>
+
+    </div>
+
+    <!-- CART MODAL -->
+    <div class="modal" id="cartModal">
+        <div class="modal-box">
+            <button class="close-button" id="closeCart">×</button>
+            <h2>Savat 🛒</h2>
+            <div id="cartItems"></div>
+            <div class="cart-total">Jami: <b id="cartTotal">0</b> so‘m</div>
+            <button class="green-button full-button" id="orderButton">Buyurtma berish</button>
+        </div>
+    </div>
+
+    <!-- INFO MODAL -->
+    <div class="modal" id="infoModal">
+        <div class="modal-box">
+            <button class="close-button" id="closeInfo">×</button>
+            <h2 id="infoTitle">Ma'lumot</h2>
+            <p id="infoText"></p>
+            <button class="green-button full-button" id="infoOk">Tushunarli</button>
+        </div>
+    </div>
+
+    <script src="./main.js"></script>
+</body>
+</html>
